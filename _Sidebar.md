@@ -1,1 +1,2 @@
-This is sidebar.
+[Home  page]
+[Usage page]
